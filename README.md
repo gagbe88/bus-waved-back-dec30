@@ -10,15 +10,15 @@ Excuse* (slug `u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64`).
 The program writes exactly one sentence to `/output/entry.txt`: the excuse the bus
 itself gives for sailing past a rider who was standing there waving.
 
-> I saw you waving, but my engine had just found that warm hum it only gets after four stops, so I chose the hum over you, and all I ask is that you see it from my side of the glass.
+> I saw you waving, but your stop is where the pothole ate two of my hubcaps, so that stop is hubcaps only now, and you are not a hubcap, sorry.
 
-180 characters, one sentence, one line, trailing newline. Nothing else is written.
+142 characters, one sentence, one line, trailing newline. Nothing else is written.
 
 ## Run
 
 ```sh
 python3 main.py
-# wrote /output/entry.txt (180 characters)
+# wrote /output/entry.txt (142 characters)
 ```
 
 The script creates `/output` if it is missing and uses only the Python standard
@@ -30,3 +30,4 @@ exactly one terminator.
 
 - `main.py` - writes the entry sentence to `/output/entry.txt`
 - `LICENSE` - MIT
+- `scratch-v2.md` - scored variants behind the current line
