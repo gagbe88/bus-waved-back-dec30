@@ -4,8 +4,8 @@
 from pathlib import Path
 
 SENTENCE = (
-    "I saw you waving, but your stop is where the pothole ate two of my hubcaps, "
-    "so that stop is hubcaps only now, and you are not a hubcap, sorry."
+    "You have left a crisp packet on my back seat every Friday since June, so "
+    "this morning I left you at the stop, and I have not stopped smiling since."
 )
 
 OUTPUT = Path("/output/entry.txt")
